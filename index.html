@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NovaTech Solutions - Modern Business Technology and Software Engineering">
+    <title>NovaTech Solutions | Engineering Digital Growth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">N</span>
+                NovaTech
+            </a>
+            
+            <nav id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button id="mobile-menu-btn" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <h1>Building Reliable Software For Modern Enterprise</h1>
+                    <p>We engineer scalable web applications, robust cloud infrastructures, and intelligent data systems that drive real business growth.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Start a Project</a>
+                        <a href="#services" class="btn btn-outline">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=800" alt="Team working on code">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section bg-alt">
+            <div class="container about-grid">
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Team collaborating">
+                </div>
+                <div class="about-content reveal">
+                    <h2>Our Engineering Philosophy</h2>
+                    <p>At NovaTech Solutions, we believe that great software is built on solid fundamentals. We avoid trendy abstractions in favor of reliable, maintainable code structures that stand the test of time.</p>
+                    <p>Our team specializes in bridging the gap between complex backend systems and fast, intuitive user interfaces.</p>
+                    <ul class="feature-list">
+                        <li>Performance Optimized Systems</li>
+                        <li>Secure Data Handling</li>
+                        <li>Scalable Cloud Architectures</li>
+                        <li>Responsive User Interfaces</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Technical Capabilities</h2>
+                    <p>Comprehensive engineering solutions for growing businesses.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="card-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Fast, responsive front-end applications built with modern HTML5, CSS3, and JavaScript logic.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <div class="card-icon">☁️</div>
+                        <h3>Cloud Infrastructure</h3>
+                        <p>Deployment and management of scalable server environments ensuring 99.9% uptime.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <div class="card-icon">📊</div>
+                        <h3>Data Integration</h3>
+                        <p>Connecting legacy databases with modern APIs for real-time analytics and reporting.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item reveal">
+                    <span class="counter" data-target="250">0</span>
+                    <span class="stat-label">Projects Deployed</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="counter" data-target="45">0</span>
+                    <span class="stat-label">Engineers</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="counter" data-target="99">0</span>
+                    <span class="stat-label">Client Retention (%)</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="counter" data-target="12">0</span>
+                    <span class="stat-label">Years Active</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Recent Deployments</h2>
+                    <p>A selection of our latest enterprise solutions.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <article class="portfolio-card reveal">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="Financial Dashboard">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>FinTech Dashboard</h3>
+                            <p>A real-time financial reporting interface.</p>
+                            <table class="tech-table">
+                                <tr>
+                                    <th>Client</th>
+                                    <td>Global Bank Inc.</td>
+                                </tr>
+                                <tr>
+                                    <th>Stack</th>
+                                    <td>Vanilla JS, Node.js</td>
+                                </tr>
+                                <tr>
+                                    <th>Load Time</th>
+                                    <td>0.8s</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=600" alt="Data Analytics">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Analytics Portal</h3>
+                            <p>Data visualization platform for retail supply chains.</p>
+                            <table class="tech-table">
+                                <tr>
+                                    <th>Client</th>
+                                    <td>RetailMax</td>
+                                </tr>
+                                <tr>
+                                    <th>Stack</th>
+                                    <td>HTML5, CSS Grid</td>
+                                </tr>
+                                <tr>
+                                    <th>Load Time</th>
+                                    <td>1.2s</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Client Feedback</h2>
+                    <p>What our partners say about our engineering quality.</p>
+                </div>
+                <div class="slider-container reveal">
+                    <div class="slider-track" id="slider-track">
+                        <div class="slide">
+                            <p class="quote">"NovaTech rebuilt our legacy portal from the ground up. The code is clean, the application is fast, and our team efficiency has doubled."</p>
+                            <h4>Michael Roberts</h4>
+                            <span>CTO, Logistics Corp</span>
+                        </div>
+                        <div class="slide">
+                            <p class="quote">"The engineering team at NovaTech doesn't just write code; they understand business logic. The API integration was flawless."</p>
+                            <h4>Sarah Chen</h4>
+                            <span>Director of IT, HealthPlus</span>
+                        </div>
+                        <div class="slide">
+                            <p class="quote">"Exceptional attention to detail in their CSS architectures and responsive designs. Highly recommended for enterprise projects."</p>
+                            <h4>David Smith</h4>
+                            <span>Lead Product Manager</span>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button id="prev-slide" aria-label="Previous Slide">←</button>
+                        <button id="next-slide" aria-label="Next Slide">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section bg-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Common questions about our development process.</p>
+                </div>
+                <div class="accordion reveal">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            What technologies do you use?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>We specialize in core web technologies including HTML5, CSS3, and ES6 JavaScript. For back-end systems, we typically utilize Node.js and Python depending on project requirements.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            How long does a typical project take?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Standard web applications take 4-6 weeks to deploy. Larger enterprise systems involving database migrations can take up to 12 weeks from initial scoping to final deployment.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            Do you provide post-launch support?
+                            <span class="icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes. Every contract includes a standard 90-day stabilization period, after which we offer tiered maintenance contracts for continuous security updates and feature scaling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Get In Touch</h2>
+                    <p>Contact our technical team to discuss your infrastructure needs.</p>
+                    <div class="info-block">
+                        <h4>Office</h4>
+                        <p>124 Tech Boulevard, Innovation District<br>San Francisco, CA 94105</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>Contact Details</h4>
+                        <p>Email: engineering@novatech.com<br>Phone: +1 (555) 019-8273</p>
+                    </div>
+                </div>
+                <div class="contact-form-container reveal">
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-msg">Name must be at least 3 characters.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-msg">Please enter a valid email address.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <span class="error-msg">Subject is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-msg">Message must be at least 10 characters.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+                        <div id="form-success" class="success-msg hidden">Your message has been sent successfully.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>NovaTech Solutions</h3>
+                <p>Engineering robust software ecosystems for modern business environments.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security Details</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year"></span> NovaTech Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Scroll to top">↑</button>
+
+</body>
+</html>
